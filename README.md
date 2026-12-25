@@ -1,2 +1,1 @@
-# studyAbroadScholarship-privacy_policy
-privacy policy and TC
+Privacy Policy and TC
